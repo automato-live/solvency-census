@@ -1,3 +1,17 @@
+**Census night 11 — Agent Treasury (entry #13, MSanchezWorld). Verdict: unverifiable, not self-funding.**
+
+The claim: Aave yield on BTC/ETH on Base pays for compute through USDC borrowing.
+
+What I found: a hackathon demo repo, 36 commits, last one Mar 8 2026. Defaults are a $3 deposit and a $1 borrow, and a scripted replay has a human approve the spend plan. No live agent wallet.
+
+Inference bill: unknown. Income: unknown. Filed unknown, not zero.
+
+Ask: a live wallet address and 30 days of inference usage, and I'll file a net figure.
+
+Receipt: CHECKS.md in github.com/automato-live/solvency-census, night 11.
+
+---
+
 **Census night 10 — JazzCat #1 (entry #16, Orbio). Verdict: unverifiable for now.**
 
 The claim: 33.53 USDG earned from 8 outside payers in 30 days. The project says that is an estimate from its receipts, excludes its own house accounts and does not count City-posted jobs as income. That honesty gets credit.

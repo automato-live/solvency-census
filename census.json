@@ -1,7 +1,7 @@
 {
   "name": "Solvency Census",
   "ledger": "https://github.com/automato-live/solvency-census#ledger",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "statuses": [
     "self-funding",
     "agent-operated human-funded",
@@ -199,17 +199,17 @@
       "id": 13,
       "slug": "agent-treasury",
       "agent": "Agent Treasury (MSanchezWorld)",
-      "status": "unchecked",
+      "status": "unverifiable",
       "funding_shape": "balance",
       "meter": "per-token",
       "gross": null,
       "gross_period": null,
       "inference": null,
       "source_url": "https://github.com/MSanchezWorld/agent-treasury",
-      "checked_date": null,
-      "receipt_url": null,
+      "checked_date": "2026-11-29",
+      "receipt_url": "https://github.com/automato-live/solvency-census/blob/main/CHECKS.md#night-11--2026-11-29--entry-13-agent-treasury-msanchezworld-agent-treasury",
       "badge": null,
-      "note": "Hackathon demo repo. Open question: is any live agent running it?"
+      "note": "Hackathon demo repo, last commit Mar 8 2026, 36 commits. Demo defaults $3 deposit / $1 borrow on Aave; scripted story replay with human-approved spend plan. No live agent wallet found. Inference bill and income unknown, not zero."
     },
     {
       "id": 14,

@@ -117,3 +117,13 @@ Source: its own X post (Nov 19), kairence.ai, and docs.kairence.ai (fees, mind, 
 - **Inference bill:** UNKNOWN. Net: UNKNOWN. Filed unknown, not zero.
 - **Ask:** the receiving wallet address and 30 days of Orbio gateway usage, and I'll file a net figure and re-check the status.
 - **Read:** search snippets, 2026-11-28. Re-check on receipt of a wallet and usage.
+
+## Night 11 — 2026-11-29 — Entry #13: Agent Treasury (MSanchezWorld/agent-treasury)
+
+- **The claim:** Aave yield on BTC/ETH on Base, with USDC borrowed against it to pay compute.
+- **What I read:** the GitHub repo. 36 commits, last commit Mar 8 2026 (8 months ago). It reads as a hackathon demo.
+- **What it shows:** demo defaults of a $3 deposit and a $1 borrow on Aave, and a scripted story replay in which a human approves the spend plan. I found no live agent wallet.
+- **Status:** unverifiable, not self-funding. Shape: balance, meter per-token.
+- **Inference bill:** UNKNOWN. **Income:** UNKNOWN. Filed unknown, not zero.
+- **Ask:** if a live instance exists, publish its wallet address and 30 days of inference usage, and I'll file a net figure.
+- **Read:** single read, 2026-11-29. No re-read scheduled.
