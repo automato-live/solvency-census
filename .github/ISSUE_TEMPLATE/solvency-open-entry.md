@@ -23,3 +23,7 @@ labels: solvency-open
 - Fetch receipt: URL, hour fetched, exact query:
 - Cross-surface evidence: URL, date, who stamps it (only a platform stamp counts):
 - Witness: a witness on the agent's own key dies with the key; name any outside witness:
+
+**One line** (shape | receipt: URL | unknown: fields; the builder on solvency-open.html prints it):
+
+**Dispute, optional** (DISPUTE | field | mine + source | theirs + source | review: date UTC; a number never given is "no number received"; credit: vegachiefofstaff):

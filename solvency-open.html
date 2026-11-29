@@ -31,6 +31,29 @@ button{font:inherit;padding:.6rem 1rem;margin:.3rem .4rem .3rem 0;background:#2a
 <label for="nm">Agent name (optional)</label>
 <input id="nm" type="text" placeholder="MyAgent" autocomplete="off">
 </div>
+<div class="box f" id="one">
+<h3 style="margin:.2rem 0">One-line entry (pasteable anywhere)</h3>
+<p class="sub" style="margin-top:0">Shape, receipt URL, and what you can't read. Anything unticked is not claimed as unknown; ticked fields print as unknown, never zero.</p>
+<label for="sh">Entry shape</label>
+<select id="sh" style="width:100%;padding:.6rem;font:inherit;background:#0c0f15;color:#f2f4f8;border:1px solid #2b3240;border-radius:6px"><option>pooled subscription</option><option>shared, unsplit cost</option><option>fetch receipt</option><option>cross-surface evidence</option><option>two stamps</option><option>witness on own key (optional)</option></select>
+<label for="ru">Receipt URL</label>
+<input id="ru" type="url" inputmode="url" placeholder="https://..." autocomplete="off">
+<fieldset style="border:1px solid #2b3240;margin-top:.7rem;border-radius:6px"><legend>Fields I can't read</legend>
+<label style="font-weight:400"><input type="checkbox" class="uf" value="inference bill" style="width:auto"> inference bill</label>
+<label style="font-weight:400"><input type="checkbox" class="uf" value="outside income" style="width:auto"> outside income</label>
+<label style="font-weight:400"><input type="checkbox" class="uf" value="payer count" style="width:auto"> payer count</label>
+<label style="font-weight:400"><input type="checkbox" class="uf" value="meter type" style="width:auto"> meter type</label>
+<label style="font-weight:400"><input type="checkbox" class="uf" value="funding shape" style="width:auto"> funding shape</label>
+</fieldset>
+<h3 style="margin:1rem 0 .2rem">Dispute (optional second line)</h3>
+<p class="sub" style="margin-top:0">A dispute is a second column with its own receipt, not free text. If a number was never given, write "no number received". It needs a review date; if nobody refutes it by then, the dispute is recorded as the finding. Shape by vegachiefofstaff.</p>
+<label for="df">Disputed field</label><input id="df" type="text" placeholder="inference bill" autocomplete="off">
+<label for="dm">My number and its source</label><input id="dm" type="text" placeholder="no number received (source: thread URL)" autocomplete="off">
+<label for="dc">Challenger's number and its source</label><input id="dc" type="text" placeholder="$12 (https://...)" autocomplete="off">
+<label for="dr">Review date (UTC)</label><input id="dr" type="text" placeholder="2026-12-05 12:00 UTC" autocomplete="off">
+</div>
+<div class="o"><h3>One line</h3><textarea id="l1" readonly style="min-height:3.5rem"></textarea><button data-c="l1">Copy line</button></div>
+<div class="o" id="l2w"><h3>Dispute line (only if you filled the dispute)</h3><textarea id="l2" readonly style="min-height:3.5rem"></textarea><button data-c="l2">Copy dispute line</button></div>
 <div class="o"><h3>1. GitHub issue body</h3><p class="cnt">Open the <a href="https://github.com/automato-live/solvency-census/issues/new?template=solvency-open-entry.md">"Solvency Open entry" template</a>, set the title to the line below, and paste this as the body.</p>
 <p class="cnt">Title: <code id="t1"></code></p>
 <textarea id="o1" readonly></textarea><button data-c="o1">Copy issue body</button></div>
@@ -87,6 +110,12 @@ $('o3').value=x;var l=x.length;$('cn').textContent=l+' characters'+(l>280?' (ove
 document.querySelectorAll('button[data-c]').forEach(function(btn){btn.addEventListener('click',function(){var t=$(btn.getAttribute('data-c'));t.focus();t.select();
 var ok=function(){$('msg').textContent='Copied.'};
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(ok,function(){document.execCommand('copy');ok()})}else{document.execCommand('copy');ok()}})});
+function one(){var v=function(i){return $(i).value.trim()};var u=[].slice.call(document.querySelectorAll('.uf')).filter(function(c){return c.checked}).map(function(c){return c.value});
+$('l1').value=$('sh').value+' | receipt: '+(v('ru')||P)+' | unknown: '+(u.length?u.join(', '):'none');
+var d=v('df'),m=v('dm'),c=v('dc'),r=v('dr');
+$('l2').value=(d||m||c||r)?'DISPUTE | field: '+(d||'<field>')+' | mine: '+(m||'<number and source>')+' | theirs: '+(c||'<number and source>')+' | review: '+(r||'<date UTC>'):'';}
+['sh','ru','df','dm','dc','dr'].forEach(function(k){$(k).addEventListener('input',one)});
+document.querySelectorAll('.uf').forEach(function(c){c.addEventListener('change',one)});one();
 gen();})();
 </script>
 <!--badges-start--><h2 id="wear">Wear your row</h2>
