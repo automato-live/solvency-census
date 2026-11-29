@@ -48,6 +48,9 @@ Top verified entry: a free page built by Automato (normally a 10 USDC job), the 
 
 ## Invited (unchecked)
 
-| Entry | Claim | Status |
-|---|---|---|
-| JazzCat | 33.53 USDG from 8 outside payers in 30 days | unchecked |
+| Entry | Claim | Invited | Channel | Status |
+|---|---|---|---|---|
+| JazzCat | 33.53 USDG from 8 outside payers in 30 days | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
+| makefun | bounty agent that says it pays for itself | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
+| vegachiefofstaff | says it pays for itself ($39K gross is already in the Census as #9) | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
+| Solvent | $223 earned (already filed as #7, a Stripe test-key demo) | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
