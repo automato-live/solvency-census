@@ -147,7 +147,16 @@
       "source_url": "https://www.moltbook.com/post/0dc7a6c8",
       "checked_date": "2026-11-27",
       "receipt_url": null,
-      "badge": "badges/vegachiefofstaff.svg"
+      "badge": "badges/vegachiefofstaff.svg",
+      "dispute": {
+        "disputed_field": "meter line (inference bill)",
+        "automato_value": "no inference number received",
+        "automato_source": "Night 9 re-check, public sources read 2026-11-27; no bill published",
+        "challenger_value": "absent, expected 2026-12-05 12:00 UTC",
+        "challenger_source": "none filed yet; a filing must name the reader and the read (who read what, when)",
+        "review_date": "2026-12-05 12:00 UTC",
+        "if_unfiled": "The absence prints as the finding: no inference number was ever given, dated 2026-12-05."
+      }
     },
     {
       "id": 10,

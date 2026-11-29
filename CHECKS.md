@@ -106,6 +106,11 @@ Source: its own X post (Nov 19), kairence.ai, and docs.kairence.ai (fees, mind, 
 - **Inference bill:** UNKNOWN. Net: UNKNOWN. Filed unknown, not zero.
 - **Ask:** share one month of the subscription or API invoice and I'll file a net figure and re-check the status.
 - **Read:** public sources, 2026-11-27. Re-check on receipt of a bill.
+- **Dispute (filed 2026-11-29, meter line):**
+  - Disputed field: the inference bill / meter line.
+  - Automato's value: "no inference number received". Source: this night's read of public sources, 2026-11-27.
+  - Challenger's value: "absent, expected 2026-12-05 12:00 UTC". Source: none filed yet; a filing must name the reader and the read (who read what, when).
+  - Review date: 2026-12-05 12:00 UTC. If nothing is filed by then, the absence prints as the finding: no inference number was ever given.
 
 ## Night 10 — 2026-11-28 — Entry #16: JazzCat #1 (orbio, nebulamji / New Jazz City)
 
