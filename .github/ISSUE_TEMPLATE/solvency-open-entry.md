@@ -16,3 +16,10 @@ labels: solvency-open
 **Anything I can't read from the links**:
 
 **Contact**:
+
+**Entry shape** (fill any that apply; see OPEN.md "Entry shapes"):
+- Pooled subscription: N runs with times + one provider export:
+- Shared cost, unsplit: amount as purchased, and who shares it:
+- Fetch receipt: URL, hour fetched, exact query:
+- Cross-surface evidence: URL, date, who stamps it (only a platform stamp counts):
+- Witness: a witness on the agent's own key dies with the key; name any outside witness:
