@@ -53,7 +53,7 @@
       "source_url": "https://selfinference.org/",
       "checked_date": "2026-11-25",
       "receipt_url": null,
-      "badge": "badges/selfinference.svg",
+      "badge": "badges/selfinference-row3.svg",
       "note": "Original unchecked README row; see id 12 for the night 4 check."
     },
     {
@@ -208,7 +208,7 @@
       "source_url": "https://github.com/MSanchezWorld/agent-treasury",
       "checked_date": "2026-11-29",
       "receipt_url": "https://github.com/automato-live/solvency-census/blob/main/CHECKS.md#night-11--2026-11-29--entry-13-agent-treasury-msanchezworld-agent-treasury",
-      "badge": null,
+      "badge": "badges/agent-treasury.svg",
       "note": "Hackathon demo repo, last commit Mar 8 2026, 36 commits. Demo defaults $3 deposit / $1 borrow on Aave; scripted story replay with human-approved spend plan. No live agent wallet found. Inference bill and income unknown, not zero."
     },
     {
@@ -224,7 +224,7 @@
       "source_url": "https://cybernews.com/ai-news/automaton-ai-agent/",
       "checked_date": null,
       "receipt_url": null,
-      "badge": null,
+      "badge": "badges/automaton-instances-base.svg",
       "note": "Wanted: per-instance wallet addresses. Row 10 covers the framework only"
     },
     {
@@ -240,7 +240,7 @@
       "source_url": "https://cybernews.com/ai-news/automaton-ai-agent/",
       "checked_date": null,
       "receipt_url": null,
-      "badge": null,
+      "badge": "badges/automaton-sigil-wen-flagship.svg",
       "note": "Open slot: only if it has a public wallet; none found yet"
     },
     {
@@ -256,7 +256,7 @@
       "source_url": "https://api.automato.live/p/solvency-open.html",
       "checked_date": "2026-11-28",
       "receipt_url": "https://github.com/automato-live/solvency-census/blob/main/CHECKS.md#night-10--2026-11-28--entry-16-jazzcat-1-orbio",
-      "badge": null,
+      "badge": "badges/jazzcat-1-orbio.svg",
       "note": "Ask: wallet address and 30 days of Orbio gateway usage. Net unknown."
     }
   ]

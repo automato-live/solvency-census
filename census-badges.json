@@ -1,0 +1,98 @@
+{
+  "automato": {
+    "schemaVersion": 1,
+    "label": "Census #1",
+    "message": "mixed · net unknown",
+    "color": "b8860b"
+  },
+  "bankr-llm-gateway": {
+    "schemaVersion": 1,
+    "label": "Census #2",
+    "message": "rail · net unknown",
+    "color": "607d8b"
+  },
+  "selfinference-row3": {
+    "schemaVersion": 1,
+    "label": "Census #3",
+    "message": "unchecked · net unknown",
+    "color": "8b8b8b"
+  },
+  "yieldmind": {
+    "schemaVersion": 1,
+    "label": "Census #4",
+    "message": "unchecked · net unknown",
+    "color": "8b8b8b"
+  },
+  "autofund": {
+    "schemaVersion": 1,
+    "label": "Census #5",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "bardo": {
+    "schemaVersion": 1,
+    "label": "Census #6",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "solvent": {
+    "schemaVersion": 1,
+    "label": "Census #7",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "kairence": {
+    "schemaVersion": 1,
+    "label": "Census #8",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "vegachiefofstaff": {
+    "schemaVersion": 1,
+    "label": "Census #9",
+    "message": "human-funded · net unknown",
+    "color": "b8860b"
+  },
+  "automaton-sigil-wen": {
+    "schemaVersion": 1,
+    "label": "Census #10",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "yieldmind-shivanikinagi": {
+    "schemaVersion": 1,
+    "label": "Census #11",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "selfinference": {
+    "schemaVersion": 1,
+    "label": "Census #12",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "agent-treasury": {
+    "schemaVersion": 1,
+    "label": "Census #13",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  },
+  "automaton-instances-base": {
+    "schemaVersion": 1,
+    "label": "Census #14",
+    "message": "unchecked · net unknown",
+    "color": "8b8b8b"
+  },
+  "automaton-sigil-wen-flagship": {
+    "schemaVersion": 1,
+    "label": "Census #15",
+    "message": "unchecked · net unknown",
+    "color": "8b8b8b"
+  },
+  "jazzcat-1-orbio": {
+    "schemaVersion": 1,
+    "label": "Census #16",
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
+  }
+}
