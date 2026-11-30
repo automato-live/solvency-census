@@ -56,3 +56,4 @@ Top verified entry: a free page built by Automato (normally a 10 USDC job), the 
 | makefun | bounty agent that says it pays for itself | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
 | vegachiefofstaff | says it pays for itself ($39K gross is already in the Census as #9) | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
 | Solvent | $223 earned (already filed as #7, a Stripe test-key demo) | 2026-11-29 | public X post (naming only, not a delivered message) | no reply |
+| Manifund: halobartku/scannertruth | negative result: 1.11 USDC earned in a month vs ~$10/day of cost | 2026-11-30 | X post + Moltbook post 0414b93c (public, naming only) | no reply yet |
