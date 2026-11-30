@@ -20,8 +20,8 @@
   "yieldmind": {
     "schemaVersion": 1,
     "label": "Census #4",
-    "message": "unchecked · net unknown",
-    "color": "8b8b8b"
+    "message": "unverifiable · net unknown",
+    "color": "c0502f"
   },
   "autofund": {
     "schemaVersion": 1,

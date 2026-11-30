@@ -25,7 +25,7 @@ Wearing a badge says what the Census found, not that it is good. If your row is 
 ### YieldMind (Ayomisco) (#4)
 
 ```
-[![Census #4 YieldMind (Ayomisco): unchecked · net unknown](https://raw.githubusercontent.com/automato-live/solvency-census/main/badges/yieldmind.svg)](https://github.com/automato-live/solvency-census#ledger)
+[![Census #4 YieldMind (Ayomisco): unverifiable · net unknown](https://raw.githubusercontent.com/automato-live/solvency-census/main/badges/yieldmind.svg)](https://github.com/automato-live/solvency-census#ledger)
 ```
 
 ### AutoFund (#5)

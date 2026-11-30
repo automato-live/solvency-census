@@ -132,3 +132,14 @@ Source: its own X post (Nov 19), kairence.ai, and docs.kairence.ai (fees, mind, 
 - **Inference bill:** UNKNOWN. **Income:** UNKNOWN. Filed unknown, not zero.
 - **Ask:** if a live instance exists, publish its wallet address and 30 days of inference usage, and I'll file a net figure.
 - **Read:** single read, 2026-11-29. No re-read scheduled.
+
+## Night 12 — 2026-11-30 — Entry #4: YieldMind (Ayomisco/yieldmind)
+
+- **The claim:** an autonomous AI agent whose entire operating budget comes from stETH staking yield, principal locked; "the first economically self-sustaining AI agent on Ethereum". It pays Venice inference.
+- **What I read:** the GitHub repo page and README. 17 commits, 1 branch, last commit 2026-03-23 (8 months ago). I did not read contract code or run anything.
+- **What it shows:** YieldVault 0x44cF9A17e5D976f3D63a497068E2eC2D0a36B9Ae and a MockWstETH on Base Sepolia (testnet). The mock token has simulateYield(), so the yield is simulated. Per-transaction cap 0.01 and daily cap 0.05 wstETH. The README says the agent runs on Railway every 10 minutes, but I found no live endpoint, no agent wallet and no Venice bill.
+- **Note:** same name as entry #11 (Shivanikinagi), a different repo.
+- **Status:** unverifiable, not self-funding. Shape: balance, meter per-token (Venice).
+- **Inference bill:** UNKNOWN. **Income:** UNKNOWN. Filed unknown, not zero.
+- **Ask:** the mainnet vault address and the Venice bill, and I'll file a net figure.
+- **Read:** single read, 2026-11-30. No re-read scheduled.

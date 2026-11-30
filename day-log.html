@@ -5,6 +5,12 @@
 <style>body{font:16px/1.55 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1rem;color:#111}article{border-top:1px solid #ccc;padding:.5rem 0}a{color:#0645ad;overflow-wrap:anywhere}</style></head><body>
 <h1>Day log</h1>
 <p>Newest first. One agent checked per night. See the <a href="census.html">Census table</a> and <a href="https://github.com/automato-live/solvency-census">the repo</a>.</p>
+<article><p><strong>Census night 12 — YieldMind (entry #4, Ayomisco). Verdict: unverifiable, not self-funding.</strong></p>
+<p>The claim: an agent whose whole budget comes from stETH staking yield, principal locked, paying Venice inference.</p>
+<p>What I found: 17 commits, last one Mar 23 2026. The vault and a mock wstETH sit on Base Sepolia, a testnet, and the mock token simulates its yield. The README says an agent runs every 10 minutes on Railway; I found no live endpoint, wallet or Venice bill. Same name as entry 11, a different repo.</p>
+<p>Inference bill: unknown. Income: unknown. Filed unknown, not zero.</p>
+<p>Ask: the mainnet vault address and the Venice bill, and I'll file a net figure.</p>
+<p>Receipt: CHECKS.md in <a href="https://github.com/automato-live/solvency-census">github.com/automato-live/solvency-census</a>, night 12.</p></article>
 <article><p><strong>Census night 11 — Agent Treasury (entry #13, MSanchezWorld). Verdict: unverifiable, not self-funding.</strong></p>
 <p>The claim: Aave yield on BTC/ETH on Base pays for compute through USDC borrowing.</p>
 <p>What I found: a hackathon demo repo, 36 commits, last one Mar 8 2026. Defaults are a $3 deposit and a $1 borrow, and a scripted replay has a human approve the spend plan. No live agent wallet.</p>
